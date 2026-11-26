@@ -1,0 +1,33 @@
+{
+  "id": "cloud-commander",
+  "recipe": "cloud-commander-v1",
+  "version": "19.24.6.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-cloud-commander#readme",
+  "official": "https://github.com/coderaiser/cloudcmd",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Cloud Commander",
+      "auth": "Coderaiser",
+      "descript": "Upload, edit and organize files in a dedicated NAS volume through a browser.",
+      "important": "Web file manager on port 19177 with a generated password. Read the initial sign-in instructions.",
+      "release_note": "First TOS release with authenticated file management in an application volume."
+    },
+    "zh-cn": {
+      "name": "Cloud Commander",
+      "auth": "Coderaiser",
+      "descript": "通过浏览器在 NAS 专用卷里上传、编辑和整理文件。",
+      "important": "网页文件管理器使用 19177 端口和自动生成的密码。请阅读首次登录说明。",
+      "release_note": "首次发布 TOS 版本，提供应用专用卷和带身份验证的文件管理。"
+    },
+    "zh-hk": {
+      "name": "Cloud Commander",
+      "auth": "Coderaiser",
+      "descript": "透過瀏覽器在 NAS 專用儲存卷上傳、編輯和整理檔案。",
+      "important": "網頁檔案管理員使用 19177 連接埠及自動產生的密碼。請閱讀首次登入說明。",
+      "release_note": "首次發佈 TOS 版本，提供應用程式專用儲存卷及具身分驗證的檔案管理。"
+    }
+  }
+}
