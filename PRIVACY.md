@@ -4,7 +4,7 @@ The NAS administrator operates this self-hosted system and controls authorized u
 
 ## Processing and storage
 
-The service reads and changes files according to authenticated user operations. Data can include file names, contents, structure and metadata. Managed content lives in the Docker volume mounted at `/files`. Setup creates a password in a mode-`0600` file in the separate `/config` volume. Docker logs can contain request paths, addresses, times and errors.
+The service reads and changes files according to authenticated user operations. Data can include file names, contents, structure and metadata. TOS mounts managed content at `/files` from the app data directory. Setup creates a password in a mode-`0600` file in the separate `/config` mount. Docker logs can contain request paths, addresses, times and errors.
 
 ## Sharing and external services
 
